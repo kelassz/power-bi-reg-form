@@ -64,7 +64,7 @@ function join(){
     };
 
 
-    fetch("https://script.google.com/macros/s/AKfycbxHshlyDWdIr5BkV7RghPkXYFuYltJC9He3rw5XiZ6newshy8COm8TQCH--jBH8YGEM/exec",{
+    fetch("https://script.google.com/macros/s/AKfycbxXPjXwNdu5jFPYMTNnHQpDIWFWDvGk-5osu5UxIxwRWcZugXxBWckYFBMMhK3fFQLs/exec",{
 
         method:"POST",
 
